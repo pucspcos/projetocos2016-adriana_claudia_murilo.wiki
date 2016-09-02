@@ -1,7 +1,7 @@
 As tarefas estão dividas entre os 3 membros
 
-Adriana:
+Adriana:Programação,Criação da nova Mecânica e Editor Unity
 
-Claudia:
+Claudia: Modelagem e Texturização dos novos objetos
 
-Murilo:
+Murilo: Modelagem,Editor Unity e partículas
