@@ -1,1 +1,1 @@
-Welcome to the projetocos2016 da Adriana, Claudia e Murilo wiki!
+Projeto de MOD do jogo Bubble Maze realizado por Adriana,Claudia e Murilo
